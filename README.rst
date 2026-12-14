@@ -29,9 +29,3 @@ System requirements
                performance                 performance
 ============== =========================== ===========================
 
-.. note::
-
-   The source text was truncated inside the table row
-   ``**CPU** | 8+ cores, high single-thread perfor`` — the recommended
-   CPU value above was completed as "8+ cores, high single-thread
-   performance". Please correct it if the original was different.
